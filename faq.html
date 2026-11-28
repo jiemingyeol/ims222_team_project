@@ -48,22 +48,24 @@
     <h1>Your questions, answered.</h1>
     <p class="subtitle">Quick answers about The Daily Aux.</p>
     <hr>
-  <section> 
+ <div class="container">
+  <h3>Frequently Asked Questions</h3>
+  
   <ul class="collapsible">
     <li>
-      <div class="collapsible-header"><i class="material-icons">filter_drama</i>First</div>
-      <div class="collapsible-body"><span>Lorem ipsum dolor sit amet.</span></div>
+      <div class="collapsible-header"><i class="material-icons">help_outline</i>What is your return policy?</div>
+      <div class="collapsible-body"><span>You can return any item within 30 days of purchase for a full refund.</span></div>
     </li>
     <li>
-      <div class="collapsible-header"><i class="material-icons">place</i>Second</div>
-      <div class="collapsible-body"><span>Lorem ipsum dolor sit amet.</span></div>
+      <div class="collapsible-header"><i class="material-icons">local_shipping</i>How long does shipping take?</div>
+      <div class="collapsible-body"><span>Standard shipping takes 3–5 business days.</span></div>
     </li>
     <li>
-      <div class="collapsible-header"><i class="material-icons">whatshot</i>Third</div>
-      <div class="collapsible-body"><span>Lorem ipsum dolor sit amet.</span></div>
+      <div class="collapsible-header"><i class="material-icons">support_agent</i>How do I contact support?</div>
+      <div class="collapsible-body"><span>Email us anytime at support@example.com.</span></div>
     </li>
-  </ul></section>
-   
+  </ul>
+</div>
     <section>
       <div class="card">
         <ul class="plain">
@@ -75,6 +77,13 @@
         </ul>
       </div>
     </section>
+
+    <script>
+  document.addEventListener('DOMContentLoaded', function() {
+    var elems = document.querySelectorAll('.collapsible');
+    var instances = M.Collapsible.init(elems, {}); 
+  });
+</script> 
   </main>
   <!-- ======================================================== -->
 
