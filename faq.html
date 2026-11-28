@@ -11,6 +11,9 @@
   <!-- Materialize JS (CDN) and site.js, which starts the navbar's mobile Sidenav -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js" defer></script>
   <script src="site.js" defer></script>
+  <script   $(document).ready(function(){
+    $('.collapsible').collapsible();
+  }); >
 </head>
 <body>
 
@@ -45,7 +48,20 @@
     <h1>Your questions, answered.</h1>
     <p class="subtitle">Quick answers about The Daily Aux.</p>
     <hr>
-
+  <ul class="collapsible">
+    <li>
+      <div class="collapsible-header"><i class="material-icons">filter_drama</i>First</div>
+      <div class="collapsible-body"><span>Lorem ipsum dolor sit amet.</span></div>
+    </li>
+    <li>
+      <div class="collapsible-header"><i class="material-icons">place</i>Second</div>
+      <div class="collapsible-body"><span>Lorem ipsum dolor sit amet.</span></div>
+    </li>
+    <li>
+      <div class="collapsible-header"><i class="material-icons">whatshot</i>Third</div>
+      <div class="collapsible-body"><span>Lorem ipsum dolor sit amet.</span></div>
+    </li>
+  </ul>
     <section>
       <div class="card">
         <ul class="plain">
