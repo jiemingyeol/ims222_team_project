@@ -1,3 +1,7 @@
+<!--
+  Sprint #3 New JavaScript Feature:
+  1. Materialize Modal ("Behind the Aux" Team Pop-Up Cards) - Line 91 (Trigger Buttons), Line 184 (Modal Containers), & Line 242 (JavaScript Initialization)
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -83,6 +87,10 @@
               <iframe src="https://www.youtube.com/embed/nMmWtKvCimo?si=jHH1h14ZmbjH7cOT" title="Carson's Favorite Video" allowfullscreen></iframe>
             </div>
           </div>
+          <!-- SPRINT #3 JAVASCRIPT FEATURE: Materialize Modal Trigger -->
+          <div class="card-action">
+            <a class="waves-effect waves-light btn modal-trigger" href="#modal-carson"><i class="material-icons left">headphones</i>Behind the Aux</a>
+          </div>
         </div>
       </div>
 
@@ -109,6 +117,9 @@
             <div class="video-container">
               <iframe src="https://www.youtube.com/embed/sOnqjkJTMaA?si=5IWIoNJU8QA9LFnl" title="Owen's Favorite Video" allowfullscreen></iframe>
             </div>
+          </div>
+          <div class="card-action">
+            <a class="waves-effect waves-light btn modal-trigger" href="#modal-owen"><i class="material-icons left">headphones</i>Behind the Aux</a>
           </div>
         </div>
       </div>
@@ -137,6 +148,9 @@
               <iframe src="https://www.youtube.com/embed/U4UFAejSQFA?si=YoCZ7u2-uPAVORUV" title="Morgan's Favorite Video" allowfullscreen></iframe>
             </div>
           </div>
+          <div class="card-action">
+            <a class="waves-effect waves-light btn modal-trigger" href="#modal-morgan"><i class="material-icons left">headphones</i>Behind the Aux</a>
+          </div>
         </div>
       </div>
       
@@ -164,10 +178,71 @@
               <iframe src="https://www.youtube.com/embed/e6y5JpPG0Ug?si=Xy5U74k2PF5417Qj" title="MJ's Favorite Video" allowfullscreen></iframe>
             </div>
           </div>
+          <div class="card-action">
+            <a class="waves-effect waves-light btn modal-trigger" href="#modal-mj"><i class="material-icons left">headphones</i>Behind the Aux</a>
+          </div>
         </div>
       </div>
 
     </div>
+
+    <!-- SPRINT #3 JAVASCRIPT FEATURE: Materialize Modal Pop-Up Windows -->
+    <!-- Carson Modal -->
+    <div id="modal-carson" class="modal">
+      <div class="modal-content">
+        <h4>Carson &bull; Behind the Aux</h4>
+        <p><strong>Go-To Listening Vibe:</strong> Windows down on a road trip or pre-game energy.</p>
+        <p><strong>Why These Three Albums:</strong> From the unmatched production of <em>Thriller</em> to festival-ready drops on <em>Motion</em> and stadium anthems from Coldplay, these three records guarantee zero skips when someone hands over the aux.</p>
+      </div>
+      <div class="modal-footer">
+        <a href="#!" class="modal-close waves-effect waves-green btn-flat">Close</a>
+      </div>
+    </div>
+
+    <!-- Owen Modal -->
+    <div id="modal-owen" class="modal">
+      <div class="modal-content">
+        <h4>Owen &bull; Behind the Aux</h4>
+        <p><strong>Go-To Listening Vibe:</strong> Late-night drives and deep lyric-focused sessions.</p>
+        <p><strong>Why These Three Albums:</strong> Billy Joel's sharp storytelling, J. Cole's hunger on <em>Friday Night Lights</em>, and Tame Impala's hypnotic synths on <em>Currents</em> represent three completely different eras that all reward listening from front to back.</p>
+      </div>
+      <div class="modal-footer">
+        <a href="#!" class="modal-close waves-effect waves-green btn-flat">Close</a>
+      </div>
+    </div>
+
+    <!-- Morgan Modal -->
+    <div id="modal-morgan" class="modal">
+      <div class="modal-content">
+        <h4>Morgan &bull; Behind the Aux</h4>
+        <p><strong>Go-To Listening Vibe:</strong> Sunday morning coffee with a record spinning on vinyl.</p>
+        <p><strong>Why These Three Albums:</strong> Lauryn Hill, Pink Floyd, and Amy Winehouse each created timeless, deeply personal albums where every transition and vocal performance feels iconic decades later.</p>
+      </div>
+      <div class="modal-footer">
+        <a href="#!" class="modal-close waves-effect waves-green btn-flat">Close</a>
+      </div>
+    </div>
+
+    <!-- MJ Modal -->
+    <div id="modal-mj" class="modal">
+      <div class="modal-content">
+        <h4>MJ &bull; Behind the Aux</h4>
+        <p><strong>Go-To Listening Vibe:</strong> Rainy study nights and discovering underground playlists.</p>
+        <p><strong>Why These Three Albums:</strong> Blending Korean indie rock from The Black Skirts, dreamy synth-pop from SYSTEM SEOUL, and Frank Ocean's <em>channel ORANGE</em> captures the exact mood of late-night headphone listening.</p>
+      </div>
+      <div class="modal-footer">
+        <a href="#!" class="modal-close waves-effect waves-green btn-flat">Close</a>
+      </div>
+    </div>
+
+    <!-- SPRINT #3 JAVASCRIPT INITIALIZATION: Initializes Materialize Modals -->
+    <script>
+      document.addEventListener('DOMContentLoaded', function () {
+        var modalElems = document.querySelectorAll('.modal');
+        M.Modal.init(modalElems);
+      });
+    </script>
+
   </main>
   <!-- ======================================================== -->
 
