@@ -1,33 +1,4 @@
-.team-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: var(--space-lg);
-  align-items: stretch;
-}
-
-@media (min-width: 600px) {
-  .team-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-.team-member {
-  display: flex;
-  flex-direction: column;
-  height: 100%;
-  margin: 0;
-  box-sizing: border-box;
-}
-
-/* Pushes the divider + BEHIND THE AUX button to the bottom of every card */
-.team-member > :last-child {
-  margin-top: auto;
-}
-
-.team-member h2 {
-  margin-bottom: var(--space-sm);
-}
-
+/* Keep the role subtitle styling used inside .card-content */
 .role {
   margin: 0 0 var(--space-md);
   color: var(--color-muted);
@@ -35,61 +6,45 @@
   font-size: 0.95rem;
 }
 
-.bio {
-  margin: 0 0 var(--space-md);
-  line-height: 1.5;
+/* Remove Materialize's invisible ::after clearfix so it doesn't act as a flex item */
+main .row.section::after {
+  content: none;
+  display: none;
 }
 
-.team-member ul {
-  padding-left: var(--space-md);
-  margin: var(--space-sm) 0;
-}
-
-.team-member > ul {
-  margin-top: 0;
-}
-
-.team-member ul ul {
-  margin-top: var(--space-sm);
-  margin-bottom: var(--space-sm);
-}
-
-.team-member li {
-  margin-bottom: var(--space-sm);
-  line-height: 1.4;
-}
-
-.video {
-  margin-top: var(--space-sm);
-  aspect-ratio: 16 / 9;
-}
-
-.video iframe {
-  width: 100%;
-  height: 100%;
-  border: 0;
-  border-radius: 4px;
-}
-/* Make Materialize's 2-column rows equal height */
+/* Turn Materialize's row into a wrapping flex container */
 main .row.section {
-  display: flex;
+  display: flex !important;
   flex-wrap: wrap;
+  align-items: stretch;
 }
 
-main .row.section > .col {
+/* Force both columns in each row to share equal height and exact 50% width */
+main .row.section > .col.s12.m6 {
   display: flex;
+  flex-direction: column;
   margin-bottom: 1.5rem;
 }
 
-/* Stretch each card to fill its column height */
-main .row.section .card {
-  display: flex;
-  flex-direction: column;
-  width: 100%;
-  margin: 0;
+@media (min-width: 601px) {
+  main .row.section > .col.s12.m6 {
+    width: 50%;
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
 }
 
-/* Let .card-content absorb extra vertical space so .card-action pins to the bottom */
-main .row.section .card-content {
+/* Stretch every card to fill 100% of its column */
+main .row.section .card {
+  display: flex !important;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* Expand .card-content so .card-action (divider + button) pins to the bottom */
+main .row.section .card .card-content {
   flex: 1;
 }
