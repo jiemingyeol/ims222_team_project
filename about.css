@@ -16,10 +16,14 @@
   flex-direction: column;
   height: 100%;
   margin: 0;
+  box-sizing: border-box;
 }
+
+/* Pushes the divider + BEHIND THE AUX button to the bottom of every card */
 .team-member > :last-child {
   margin-top: auto;
 }
+
 .team-member h2 {
   margin-bottom: var(--space-sm);
 }
@@ -42,14 +46,7 @@
 }
 
 .team-member > ul {
-  display: flex;
-  flex: 1;
-  flex-direction: column;
   margin-top: 0;
-}
-
-.team-member > ul > li:last-child {
-  margin-top: auto;
 }
 
 .team-member ul ul {
