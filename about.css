@@ -48,3 +48,15 @@ main .row.section .card {
 main .row.section .card .card-content {
   flex: 1;
 }
+/* Stack elements inside .card-content vertically */
+main .row.section .card .card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Push "Favorite Video:" and .video-container together to the bottom of .card-content */
+main .row.section .card .card-content > h6:last-of-type {
+  margin-top: auto;
+  padding-top: 1rem;
+}
