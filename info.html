@@ -1,3 +1,7 @@
+<!--
+  Sprint #3 New JavaScript Feature:
+  1. Materialize Tabs (Info page: On Tour / Trending / Controversy) - Line 55 (Tab List), Line 62 (Tab Panels), & Line 127 (JavaScript Initialization)
+-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -47,62 +51,82 @@
     <p class="subtitle">Who's on tour, what's trending, and what's making headlines.</p>
     <hr>
 
-    <section>
-      <div class="section-eyebrow">On Tour</div>
-      <h2>Major Global Stadium &amp; Arena Tours</h2>
-      <div class="card">
-        <p>Artists across genres are filling venues worldwide on major tours, including BTS (ARIRANG Reunion Tour), Harry Styles (Together, Together Tour featuring extended residencies), Bruno Mars, Olivia Rodrigo (The Unraveled Tour), Metallica (M72 World Tour), Bad Bunny, and Karol G.</p>
-        <p><a href="https://www.TicketsForGood.com" target="_blank" rel="noopener">www.TicketsForGood.com</a></p>
-      </div>
-      <div class="card">
-        <h3>Ye (Kanye West) &mdash; Live Stadium Tour</h3>
-        <p>Ye is currently on his solo 2026 stadium run supporting his album <em>Bully</em>, performing massive stadium dates across the globe &mdash; including recent stops at Chicago's Soldier Field, alongside upcoming U.S. fall dates at major venues like Houston's NRG Stadium, Arlington's AT&amp;T Stadium, and Glendale's State Farm Stadium.</p>
-        <p><a href="https://www.Vibe971.com" target="_blank" rel="noopener">www.Vibe971.com</a></p>
-      </div>
-    </section>
+    <!-- MATERIALIZE COMPONENT: Tabs (not covered in class). Each link points to the panel below with the same id. -->
+    <ul class="tabs">
+      <li class="tab"><a class="active" href="#tab-tour">On Tour</a></li>
+      <li class="tab"><a href="#tab-trending">Trending</a></li>
+      <li class="tab"><a href="#tab-controversy">Controversy</a></li>
+    </ul>
 
-    <section>
-      <h2>Current Tours</h2>
-      <div class="card">
-        <ul class="plain">
-          <li><strong>Ariana Grande</strong> &mdash; The Eternal Sunshine Tour (her massive return to touring after six years)</li>
-          <li><strong>Lady Gaga</strong> &mdash; The Mayhem Ball Tour</li>
-          <li><strong>Luke Combs</strong> &mdash; My Kinda Saturday Night Tour (major stadium tour spanning North America and international dates)</li>
-          <li><strong>Rush</strong> &mdash; Fifty Something Tour (first tour in 11 years celebrating their 50+ year legacy)</li>
-          <li><strong>AC/DC</strong> &mdash; Power Up Tour (major rock stadium run)</li>
-        </ul>
-      </div>
-    </section>
+    <!-- Tab panels: add new cards inside the panel they belong to -->
+    <div id="tab-tour">
+      <section>
+        <div class="section-eyebrow">On Tour</div>
+        <h2>Major Global Stadium &amp; Arena Tours</h2>
+        <div class="card">
+          <p>Artists across genres are filling venues worldwide on major tours, including BTS (ARIRANG Reunion Tour), Harry Styles (Together, Together Tour featuring extended residencies), Bruno Mars, Olivia Rodrigo (The Unraveled Tour), Metallica (M72 World Tour), Bad Bunny, and Karol G.</p>
+          <p><a href="https://www.TicketsForGood.com" target="_blank" rel="noopener">www.TicketsForGood.com</a></p>
+        </div>
+        <div class="card">
+          <h3>Ye (Kanye West) &mdash; Live Stadium Tour</h3>
+          <p>Ye is currently on his solo 2026 stadium run supporting his album <em>Bully</em>, performing massive stadium dates across the globe &mdash; including recent stops at Chicago's Soldier Field, alongside upcoming U.S. fall dates at major venues like Houston's NRG Stadium, Arlington's AT&amp;T Stadium, and Glendale's State Farm Stadium.</p>
+          <p><a href="https://www.Vibe971.com" target="_blank" rel="noopener">www.Vibe971.com</a></p>
+        </div>
+      </section>
 
-    <section>
-      <div class="section-eyebrow">Trending</div>
-      <h2>Top Trending Artists</h2>
-      <div class="card">
-        <ul class="plain">
-          <li><strong>Peso Pluma &amp; Tito Double P</strong> &mdash; Dominating top award categories and Latin chart spots</li>
-          <li><strong>Taylor Swift</strong> &mdash; Continuing her streak near the top of the Billboard Hot 100</li>
-          <li><strong>Morgan Wallen</strong> &mdash; Heavy chart presence with his Still The Problem era</li>
-          <li><strong>Megan Moroney</strong> &mdash; Surging in popularity following the release of her album Cloud 9</li>
-        </ul>
-      </div>
-    </section>
+      <section>
+        <h2>Current Tours</h2>
+        <div class="card">
+          <ul class="plain">
+            <li><strong>Ariana Grande</strong> &mdash; The Eternal Sunshine Tour (her massive return to touring after six years)</li>
+            <li><strong>Lady Gaga</strong> &mdash; The Mayhem Ball Tour</li>
+            <li><strong>Luke Combs</strong> &mdash; My Kinda Saturday Night Tour (major stadium tour spanning North America and international dates)</li>
+            <li><strong>Rush</strong> &mdash; Fifty Something Tour (first tour in 11 years celebrating their 50+ year legacy)</li>
+            <li><strong>AC/DC</strong> &mdash; Power Up Tour (major rock stadium run)</li>
+          </ul>
+        </div>
+      </section>
+    </div>
 
-    <section>
-      <div class="section-eyebrow">Controversy</div>
-      <h2>Industry Scandals &amp; Controversies</h2>
-      <div class="card">
-        <h3>The Steer Files &amp; Hard Techno Industry Investigation</h3>
-        <p>Whistleblower leaks exposed systemic pay-to-play ("cover-price") structures, gatekeeping, and management failures across major dance music agencies.</p>
-      </div>
-      <div class="card">
-        <h3>AI Remixing &amp; Copyright Battles</h3>
-        <p>Major debates surrounding Spotify's integration of AI-driven remix tools and legal friction with record labels over digital royalties.</p>
-      </div>
-      <div class="card">
-        <h3>Ongoing Executive Legal Fallout</h3>
-        <p>Continuing legal and industry reverberations surrounding high-profile music executive cases (e.g., Sean "Diddy" Combs trials).</p>
-      </div>
-    </section>
+    <div id="tab-trending">
+      <section>
+        <div class="section-eyebrow">Trending</div>
+        <h2>Top Trending Artists</h2>
+        <div class="card">
+          <ul class="plain">
+            <li><strong>Peso Pluma &amp; Tito Double P</strong> &mdash; Dominating top award categories and Latin chart spots</li>
+            <li><strong>Taylor Swift</strong> &mdash; Continuing her streak near the top of the Billboard Hot 100</li>
+            <li><strong>Morgan Wallen</strong> &mdash; Heavy chart presence with his Still The Problem era</li>
+            <li><strong>Megan Moroney</strong> &mdash; Surging in popularity following the release of her album Cloud 9</li>
+          </ul>
+        </div>
+      </section>
+    </div>
+
+    <div id="tab-controversy">
+      <section>
+        <div class="section-eyebrow">Controversy</div>
+        <h2>Industry Scandals &amp; Controversies</h2>
+        <div class="card">
+          <h3>The Steer Files &amp; Hard Techno Industry Investigation</h3>
+          <p>Whistleblower leaks exposed systemic pay-to-play ("cover-price") structures, gatekeeping, and management failures across major dance music agencies.</p>
+        </div>
+        <div class="card">
+          <h3>AI Remixing &amp; Copyright Battles</h3>
+          <p>Major debates surrounding Spotify's integration of AI-driven remix tools and legal friction with record labels over digital royalties.</p>
+        </div>
+        <div class="card">
+          <h3>Ongoing Executive Legal Fallout</h3>
+          <p>Continuing legal and industry reverberations surrounding high-profile music executive cases (e.g., Sean "Diddy" Combs trials).</p>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', function() {
+        M.Tabs.init(document.querySelector('.tabs'), {});
+      });
+    </script>
   </main>
   <!-- ======================================================== -->
 

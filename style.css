@@ -218,3 +218,26 @@ b,
 strong {
   font-weight: 700;
 }
+
+/* Tabs (Materialize tabs recolored to the site accent; used on the Info page) */
+.tabs {
+  margin-bottom: 2rem;
+  border-bottom: 1px solid var(--color-border);
+  background-color: transparent;
+}
+
+.tabs .tab a,
+.tabs .tab a:focus,
+.tabs .tab a:focus.active {
+  color: var(--color-muted);
+  background-color: transparent;
+}
+
+.tabs .tab a:hover,
+.tabs .tab a.active {
+  color: var(--color-accent);
+}
+
+.tabs .indicator {
+  background-color: var(--color-accent);
+}
