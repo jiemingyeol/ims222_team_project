@@ -178,6 +178,16 @@ footer.page-footer .footer-copyright {
   background: rgba(255, 255, 255, 0.06);
 }
 
+/* Buttons (Materialize .btn recolored to the site accent) */
+.btn,
+.btn:focus {
+  background-color: var(--color-accent);
+}
+
+.btn:hover {
+  background-color: #6e472e;
+}
+
 /* Materialize compatibility: it hides plain form controls, shrinks labels and textareas,
    and makes <strong> too light for Georgia. Keep plain HTML (like the Contact form) working. */
 [type="radio"]:not(:checked),

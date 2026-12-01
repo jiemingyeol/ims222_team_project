@@ -176,16 +176,6 @@ main {
   margin: 0.5rem 0 1rem;
 }
 
-.recommender .btn,
-.recommender .btn:hover,
-.recommender .btn:focus {
-  background-color: var(--color-accent);
-}
-
-.recommender .btn:hover {
-  background-color: #6e472e;
-}
-
 .recommender .btn-flat,
 .recommender .btn-flat:hover,
 .recommender .btn-flat:focus {
