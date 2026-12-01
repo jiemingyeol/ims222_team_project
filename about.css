@@ -70,3 +70,26 @@
   border: 0;
   border-radius: 4px;
 }
+/* Make Materialize's 2-column rows equal height */
+main .row.section {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+main .row.section > .col {
+  display: flex;
+  margin-bottom: 1.5rem;
+}
+
+/* Stretch each card to fill its column height */
+main .row.section .card {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  margin: 0;
+}
+
+/* Let .card-content absorb extra vertical space so .card-action pins to the bottom */
+main .row.section .card-content {
+  flex: 1;
+}
