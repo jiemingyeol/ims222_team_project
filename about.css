@@ -2,6 +2,7 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: var(--space-lg);
+  align-items: stretch;
 }
 
 @media (min-width: 600px) {
@@ -13,8 +14,12 @@
 .team-member {
   display: flex;
   flex-direction: column;
+  height: 100%;
+  margin: 0;
 }
-
+.team-member > :last-child {
+  margin-top: auto;
+}
 .team-member h2 {
   margin-bottom: var(--space-sm);
 }
